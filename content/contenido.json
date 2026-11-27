@@ -1,0 +1,123 @@
+{
+  "productos": [
+    {
+      "slug": "bobinadoras-para-transformadores-de-potencia",
+      "nombre": "Bobinadoras para transformadores de potencia",
+      "descripcion": "Máquina desarrollada para la construcción de bobinas de los transformadores de potencia, modelo BP 2500 – 550.",
+      "caracteristicas": "[BP 2500-550]\nLongitud máxima entre puntas: 2.500 mm\nDiámetro máximo de bobina: 1.800 mm\nTorque máximo: 5.500 Nm\nPotencia motor de husillo: 7,5 HP a 1.400 rpm\nFreno electromagnético: en motor\nVelocidad mínima: 1 rpm\nVelocidad máxima: 15 rpm\nInterfaz de usuario con pantalla: Display\nAlimentación eléctrica: 380 Vca + N (50 Hz)\nConexión a tierra segura: requiere\nConsumo eléctrico: 6 Kw\nFijación (cantidad-diámetro): 8 x 16 mm\nLongitud aproximada: 4.000 mm\nAltura aproximada: 1.600 mm\nProfundidad aproximada: 800 mm",
+      "como_funciona": "Seteo y funcionamiento de la máquina:\n- Velocidad máxima de giro en el eje.\n- Contador de espiras.\n- Sentido de giro de la bobina (horario – antihorario).\n- Bobinado por pedal.\n- Mantenimiento de los parámetros del bobinado en caso de corte de energía.\n- Información en pantalla de cantidad de espiras.\n- Arranque y desaceleración progresiva.\n- Freno de planchuelas desplazable en el ancho del bobinado.\n- Mordaza de freno neumático de accionamiento manual.\n- Devanador automático de bobinado (opcional).\n- Seguidor automático del freno de la planchuela (opcional).\n\nAdicionales:\n- Puente presor, para mantener presionada la última espira del bobinado.\n- Devanador automático para llevar el avance del paquete de espiras en el bobinado.\n- Avance automático del freno del paquete de planchuelas, según avanza el bobinado.",
+      "imagen": "bobinadora-potencia-2.webp",
+      "galeria": [
+        "bobinadora-potencia-1.webp",
+        "bobinadora-potencia-2.webp",
+        "bobinadora-potencia-3.webp"
+      ],
+      "orden": 1
+    },
+    {
+      "slug": "forradora-de-alta-velocidad",
+      "nombre": "Forradora de alta velocidad",
+      "descripcion": "Máquina desarrollada para el forrado de alambres o planchuelas usados en la construcción de bobinas de transformadores; de alta velocidad de forrado, para ser usada principalmente con materiales de forrado sintéticos.\n\nMuy fácil de usar, con pantalla tipo touch desde donde se ingresan datos como la longitud a forrar, la velocidad de forrado, el ancho del material, etc.\n\nSilenciosa; segura; de bajo mantenimiento, y alta producción.",
+      "caracteristicas": "Posee dos cabezales, cada uno de los cuales puede colocar una capa de forrado.\nEl giro de los cabezales puede ser seteado, de forma tal que ambos pueden girar en el mismo sentido, o en sentido cruzado.\nLa máquina también se puede utilizar con un solo cabezal activo.",
+      "como_funciona": "A través de una pantalla de interfase tipo Touch se cargan los datos necesarios para el forrado, como ser la cantidad de metros a forrar o el ancho total del material ya forrado. También se pueden visualizar los metros ya forrados, o la producción por turnos.\n\nPosee un soporte de rollos de material a forrar, con freno, y un encarretador de material forrado. Este encarretador, en la medida que recoge el material, lo va devanando. El devanador no desplaza el material, sino que mueve el carretel para evitar deformaciones del material forrado. Para el devanado será necesario setear manualmente el ancho del carretel y, con el dato cargado por pantalla del ancho del material forrado, será suficiente para el correcto desplazamiento del devanador.\n\nLa máquina tiene una pendiente de aceleración suave, y velocidad variable. Posee un sistema de pare automático en caso de corte o faltante de material de forrado en cualquiera de los cabezales. En caso de corte de alguno de los materiales de forrado; o apertura de la tapa de protección; o accionamiento de los botones de emergencia, la máquina se detendrá de inmediato.",
+      "imagen": "forradora-de-alta-velocidad.webp",
+      "galeria": [
+        "forradora-de-alta-velocidad.webp"
+      ],
+      "orden": 2
+    },
+    {
+      "slug": "bobinadoras-con-devanador-automatico",
+      "nombre": "Bobinadoras con devanador automático",
+      "descripcion": "Estas máquinas bobinadoras automáticas permiten la construcción de las bobinas de los transformadores de distribución eléctrica, de forma muy eficiente.",
+      "caracteristicas": "[Ru-01]\nDiámetro máximo de la bobina: 300 mm\nLongitud máxima de la bobina: 300 mm\nVelocidad mínima de rotación: 80 rpm\nVelocidad máxima de rotación: 500 rpm\nCantidad máxima de derivaciones: 12\nCantidad máxima de espiras: 9999\nPaso mínimo de devanado: 0,25 mm\nMecánica del devanador: servomotor\nPotencia motor de husillo: 3 H.P.\nFreno en: motor\nInterfaz de usuario con pantalla: Soft Touch de 6\"\nAlimentación eléctrica: monofásica\nLongitud: 1.200 mm\nAltura: 1.000 mm\nProfundidad: 900 mm\n[Mi-01]\nDiámetro máximo de la bobina: 500 mm\nLongitud máxima de la bobina: 400 mm\nVelocidad mínima de rotación: 50 rpm\nVelocidad máxima de rotación: 450 rpm\nCantidad máxima de derivaciones: 12\nCantidad máxima de espiras: 9999\nPaso mínimo de devanado: 0,35 mm\nMecánica del devanador: servomotor\nPotencia motor de husillo: 4 H.P.\nFreno en: motor\nInterfaz de usuario con pantalla: Soft Touch de 6\"\nAlimentación eléctrica: trifásica\nLongitud: 1.700 mm\nAltura: 1.800 mm\nProfundidad: 900 mm\n[Fo-02]\nDiámetro máximo de la bobina: 600 mm\nLongitud máxima de la bobina: 1.100 mm\nVelocidad mínima de rotación: 20 rpm\nVelocidad máxima de rotación: 240 rpm\nCantidad máxima de derivaciones: 12\nCantidad máxima de espiras: 9999\nPaso mínimo de devanado: 0,50 mm\nMecánica del devanador: servomotor\nPotencia motor de husillo: 5,5 H.P.\nFreno en: husillo\nInterfaz de usuario con pantalla: Soft Touch de 6\"\nAlimentación eléctrica: trifásica\nLongitud: 2.300 mm\nAltura: 1.850 mm\nProfundidad: 900 mm\n[Ru-02/3]\nDiámetro máximo sobre bancada: 400 mm\nLongitud máxima entre puntas: 700 mm\nVelocidad mínima de rotación: 15 rpm\nVelocidad máxima de rotación: 420 rpm\nCantidad máxima de derivaciones: 12\nCantidad máxima de espiras: 9.999 (*)\nPaso de devanado mín. / máx.: 0,15 / 25 mm\nPrecisión del devanador: 0,01 mm\nMecánica del devanador: motor paso a paso\nPotencia motor de husillo: 4 HP a 1.500 rpm\nTorque máximo disponible: 8 Kgm\nFreno electromagnético en: motor\nInterfaz de usuario: pantalla + teclado\nAlimentación eléctrica: 3x380 Vca + N 50 Hz\nConexión a tierra segura: requiere\nConsumo eléctrico estimado: 5 Kw\nFijación (cantidad-diámetro): 4 x 12 mm\nPermite platos monta bobina: Sí\nLongitud aproximada: 1.800 mm\nAltura aproximada: 1.600 mm\nProfundidad aproximada: 900 mm\nPeso aproximado: 480 kg\nAvance máx. del devanador a 10 rpm (potenciómetro en mínimo): 25 mm por vuelta\nAvance máx. del devanador a 80 rpm: 25 mm por vuelta\nAvance máx. del devanador a 110 rpm: 20 mm por vuelta\nAvance máx. del devanador a 210 rpm: 10 mm por vuelta\nAvance máx. del devanador a 350 rpm: 7 mm por vuelta\nAvance máx. del devanador a 420 rpm (potenciómetro en máximo): 6 mm por vuelta\n(*) Contando las vueltas con un decimal. Sin decimal, el total de espiras es de 99.999.\n[Fo-02/3]\n[Di-04/15/2]\n[BM 28-40-15]\nDiámetro máximo de bobina: 280 mm\nLongitud máxima entre puntas: 400 mm\nVelocidad mínima de rotación: 40 rpm\nVelocidad máxima de rotación: 750 rpm\nCantidad máxima de derivaciones: 14\nCantidad máxima de espiras: 9999\nPaso de devanado mín. / máx.: 0,10 – 2,5 mm\nMecánica del devanador: motor paso a paso\nPotencia motor de husillo: 1,5 HP a 900 rpm\nRelación motor / husillo: 1 a 1\nTorque máximo disponible: 1,2 Kgm\nCapacidad de arrastre en diámetro máx.: 10 Kg\nPeso máximo de bobina: 30 Kg\nFreno electromagnético: motor\nInterfaz de usuario con pantalla: Display + teclado\nAlimentación eléctrica: 220 Vca + N (50 Hz)\nConexión a tierra segura: requiere\nConsumo eléctrico: 1,5 Kw\nFijación (cantidad-diámetro): 4 x 10 mm\nLongitud aproximada: 1.120 mm\nAltura aproximada: 650 mm\nProfundidad aproximada: 400 mm",
+      "como_funciona": "Carga de datos: por pantalla, donde se ingresan datos como ser la cantidad de espiras a cada derivación; curva de aceleración; velocidad máxima de giro; diámetro del material a bobinar; número de espiras por capa; etc.\n\nBobinado: posee un devanador de material que está “enclavijado” electrónicamente con el giro del husillo, y avanza según el ancho del material (dato que se carga por pantalla). Dicho devanador puede trabajar entre topes para la longitud de cada capa de bobinado o bien por número de espiras por capa. En este caso, dos vueltas antes de llegar al número de espira seteado la máquina anula el pedal y entra en una curva de frenado deteniendo el giro en la espira correspondiente. Lo mismo sucede cuando llega al número de espiras correspondiente a cada derivación, emitiendo en ambos casos una señal luminosa de aviso.\n\nDurante los preparativos de la bobina, la máquina está en marcha lenta (avante o retroceso), para permitir los ajustes necesarios. Al pulsar el botón “marcha” la máquina queda lista para bobinar en modo automático. Lo hará pisando el pedal correspondiente o bien pulsando el botón de automático (libera al operario). Al llegar a la espira correspondiente la máquina se detiene y el pedal queda solo en marcha lenta para permitir la colocación de aislaciones. Pulsando nuevamente “marcha” se continúa el bobinado.\n\nEmergencia: al pulsar el botón correspondiente la máquina se detiene con su máxima capacidad de frenado, indicando con una señal luminosa intermitente. Solo permanece activo el pedal de marcha lenta.\n\nCaracterísticas de seteo y funcionamiento (el programa es el mismo para todas nuestras máquinas bobinadoras):\n- Velocidad máxima de giro en el eje.\n- Diámetro de alambre.\n- Modificación de diámetro de alambre durante el bobinado.\n- N° de espiras por capa.\n- Modificación de cantidad de espiras por capa durante el bobinado.\n- N° de espiras totales.\n- Cantidad de espiras a cada derivación.\n- Parada intermedia en cada capa (separadores de cinta).\n- Sentido de giro de la bobina (horario – antihorario).\n- Guardado en memoria de las recetas de bobinas.\n- Bobinado por pedal o automático con pulsador.\n- Habilitación / parada del devanador automático.\n- Corrección de la posición del devanador durante el bobinado.\n- Mantenimiento de los parámetros del bobinado en caso de corte de energía.\n- Información en pantalla del proceso de bobinado.\n- Mantenimiento de la tensión del alambre (anti-cabeceo).\n- Arranque y desaceleración progresiva.\n- Posibilidad de realizar dos bobinados, con puesta a cero intermedia.",
+      "imagen": "maquina-bobinadora-automatica-1.webp",
+      "galeria": [
+        "maquina-bobinadora-automatica-1.webp",
+        "bobinadora-devanador-ru-02-3-1.webp",
+        "bobinadora-devanador-ru-02-3-2.webp",
+        "bobinadora-devanador-ru-02-3-3.webp",
+        "bobinadora-devanador-ru-02-3-4.webp",
+        "bobinadora-devanador-panel.webp"
+      ],
+      "orden": 3
+    },
+    {
+      "slug": "bobinadora-de-mesa",
+      "nombre": "Bobinadora de mesa",
+      "descripcion": "A nuestra probada serie de máquinas bobinadoras hemos incorporado un modelo de máquina semi-automática, de mesa, para realizar los bobinados de transformadores eléctricos, especialmente desarrollada para bobinas de pequeños tamaños (tipo “rurales” o capacitores).\n\nPosee un sistema automático para el devanado del material a bobinar. El programa es el mismo para todas nuestras máquinas bobinadoras.",
+      "caracteristicas": "[BM 28-40-15]\nDiámetro máximo de bobina: 280 mm\nLongitud máxima entre puntas: 400 mm\nVelocidad mínima de rotación: 40 rpm\nVelocidad máxima de rotación: 750 rpm\nCantidad máxima de derivaciones: 14\nCantidad máxima de espiras: 9999\nPaso de devanado mín. / máx.: 0,10 – 2,5 mm\nMecánica del devanador: motor paso a paso\nPotencia motor de husillo: 1,5 HP a 900 rpm\nRelación motor / husillo: 1 a 1\nTorque máximo disponible: 1,2 Kgm\nCapacidad de arrastre en diámetro máx.: 10 Kg\nPeso máximo de bobina: 30 Kg\nFreno electromagnético: motor\nInterfaz de usuario con pantalla: Display + teclado\nAlimentación eléctrica: 220 Vca + N (50 Hz)\nConexión a tierra segura: requiere\nConsumo eléctrico: 1,5 Kw\nFijación (cantidad-diámetro): 4 x 10 mm\nLongitud aproximada: 1.120 mm\nAltura aproximada: 650 mm\nProfundidad aproximada: 400 mm",
+      "como_funciona": "Características de seteo y funcionamiento:\n- Velocidad máxima de giro en el eje.\n- Diámetro de alambre.\n- Modificación de diámetro de alambre durante el bobinado.\n- N° de espiras por capa.\n- Modificación de cantidad de espiras por capa durante el bobinado.\n- N° de espiras totales.\n- Cantidad de espiras a cada derivación.\n- Parada intermedia en cada capa (separadores de cinta).\n- Sentido de giro de la bobina (horario – antihorario).\n- Guardado en memoria de las recetas de bobinas.\n- Bobinado por pedal o automático con pulsador.\n- Habilitación / parada del devanador automático.\n- Corrección de la posición del devanador durante el bobinado.\n- Mantenimiento de los parámetros del bobinado en caso de corte de energía.\n- Información en pantalla del proceso de bobinado.\n- Mantenimiento de la tensión del alambre (anti-cabeceo).\n- Arranque y desaceleración progresiva.\n- Posibilidad de realizar dos bobinados, con puesta a cero intermedia.\n\nGarantía: seis meses por defecto de construcción.",
+      "imagen": "bobinadora-de-mesa-3.webp",
+      "galeria": [
+        "bobinadora-de-mesa-1.webp",
+        "bobinadora-de-mesa-2.webp",
+        "bobinadora-de-mesa-3.webp",
+        "bobinadora-de-mesa-4.webp",
+        "bobinadora-de-mesa-5.webp"
+      ],
+      "orden": 4
+    },
+    {
+      "slug": "checkweiger",
+      "nombre": "Checkweiger",
+      "descripcion": "Eficaz máquina automática para el control y descarte de envases que estén fuera del peso requerido.\n\nAsegura que el producto entregado esté según lo indicado y evita los reclamos comerciales o pérdidas por sobrepeso.",
+      "caracteristicas": "Según los requerimientos puede:\nSer construida en acero pintado o en acero inoxidable.\nPoseer contenedor de productos descartados.\nPoseer indicador totalizador de envases fallados.\nContar con una salida para interconexión a P.C.",
+      "como_funciona": "La máquina automática para el control de peso de productos envasados está diseñada para ser instalada en la línea de producción; más precisamente al final de la misma, y previa al envío a depósito. Se construye de acuerdo al tipo y peso de los envases a controlar.\n\nLa máquina verifica el peso del producto, descartando los que están por arriba y/o debajo del peso estipulado. De esta forma se evita enviar al mercado productos por debajo de lo indicado en la etiqueta, y también los que exceden el peso (evitando pérdidas por sobrepeso).",
+      "imagen": "checkweiger-4.webp",
+      "galeria": [
+        "checkweiger-1.webp",
+        "checkweiger-2.webp",
+        "checkweiger-3.webp",
+        "checkweiger-4.webp",
+        "checkweiger-5.webp"
+      ],
+      "orden": 5
+    },
+    {
+      "slug": "balanza-llenadora",
+      "nombre": "Balanza llenadora",
+      "descripcion": "Máquina llenadora de bolsas, de alta velocidad de llenado, eficiente, precisa y confiable.\n\nEs un equipo diseñado para el dosificado y llenado de bolsas con materiales granulados secos, como ser: pellets de P.V.C. o similares; alimentos balanceados; harinas; rebozador; etc. Puede ser utilizado para llenar bolsas valvuladas o abiertas.",
+      "caracteristicas": "Control integrado totalmente digital, con sensor de carga y tornillo alimentador, más variador electrónico de velocidad del motor, que permite programar distintos caudales para el llenado.\nAlimentación gravimétrica del producto desde silo, tolva, big-bag, etc.\nPanel de operaciones estanco tipo IP-54 con teclado a membrana, y comandos industriales de alta resistencia para arranque y parada del ciclo (con «stand-by»). Display digital indicador del peso y de la operación al instante.\nChasis en acero SAE 1020 pintado en Epoxi; con pico llenador en acero inoxidable.\nOpcionales: corrección automática de la dosificación; contador / acumulador de pesadas en el display; transferencia de datos a PC, vía RS-232C o red RS-485; tolva de lecho fluido; equipo cargador en acero inoxidable.\nDimensiones: alto 1.700 mm · ancho 450 mm · profundidad 1.600 mm.",
+      "como_funciona": "Estos dosificadores gravimétricos, ya sean para bolsas abiertas o valvuladas, pueden ser de llenado directo (la balanza pesa en la medida que se llena la bolsa), o de llenado indirecto. En este caso el pesaje es en un paso intermedio, y luego el equipo cargador llena la bolsa con el material ya pesado.",
+      "imagen": "balanza-llenadora-4.webp",
+      "galeria": [
+        "balanza-llenadora-1.webp",
+        "balanza-llenadora-2.webp",
+        "balanza-llenadora-3.webp",
+        "balanza-llenadora-4.webp",
+        "balanza-llenadora-5.webp",
+        "balanza-llenadora-6.webp",
+        "balanza-llenadora-7.webp"
+      ],
+      "orden": 6
+    },
+    {
+      "slug": "forradora-de-tres-cabezales",
+      "nombre": "Forradora de tres cabezales",
+      "descripcion": "Máquina diseñada para el forrado o empapelado de alambres y/o planchuelas usadas en la confección de bobinas de transformadores, capaz de colocar hasta cuatro papeles por cada uno de los tres cabezales que posee.\n\nTiene la propiedad de poder conformar “binatos” en una sola operación. De fácil manejo; es muy versátil y de gran producción.",
+      "caracteristicas": "La máquina posee tres cabezales forradores, cada uno de los cuales puede albergar hasta cuatro rollos de papel. Los mismos serán montados en sendos soportes con freno (regulables en tensión) y posee un sistema electrónico de parada automática de modo tal de detener la marcha en caso del corte o finalización del papel de forrado.\nLos rollos de papel a utilizar para el forrado pueden ser de hasta 280 mm de diámetro y para el recambio de los rollos de papel no es necesario el corte del material a forrar.\nLa velocidad de giro de los cabezales forradores podrá variarse electrónicamente (y de forma independiente); así como también la velocidad de avance del material.",
+      "como_funciona": "En el ingreso del material a forrar está instalado un sistema enderezador del material, y a la entrada y salida de los platos posee guiadores para mantener en posición el material a forrar.\n\nPara el conformado de binatos, el primer cabezal forra uno de los conductores, luego del cual se adiciona la segunda planchuela, de forma superpuesta. Así superpuestas, las planchuelas pasan por los dos siguientes cabezales, los cuales pueden colocar hasta cuatro capas de papel cada uno. Las velocidades de giro de los cabezales, como así también el sentido de giro, se pueden variar de forma independiente.\n\nLos cabezales tienen una cobertura de forma tal que impide al operario ingresar sus manos estando la máquina en funcionamiento. Al abrir alguna de las puertas de protección, la máquina se detiene en situación de emergencia.\n\nEl material es traccionado con un sistema tipo “oruga”, para evitar los endurecimientos propios de hacerlo girar sobre una rueda de tracción.\n\nEl devanador admite un carretel cuyo diámetro menor es de 480 mm, diámetro mayor 1000 mm y un ancho máximo de 350 mm. Nuestro sistema de devanador mantiene fija la línea de avance de la planchuela y mueve el carretel, evitando endurecimientos del material forrado. La capacidad máxima de peso a soportar en el carrete de devanado es de 250 kg. El devanador posee un embrague para mantener constante la tensión del material a devanar.\n\nEl ancho a devanar (ancho del interior del carretel) se puede regular manualmente de forma práctica y sencilla. También permite regular el paso del devanado, lo que se realiza desde la pantalla del tablero. En la pantalla también se pueden setear los metros a forrar y se visualiza el totalizador de metros forrados.",
+      "imagen": "forradora-de-tres-cabezales-2.webp",
+      "galeria": [
+        "forradora-de-tres-cabezales-1.webp",
+        "forradora-de-tres-cabezales-2.webp",
+        "forradora-de-tres-cabezales-3.webp",
+        "forradora-de-tres-cabezales-4.webp",
+        "forradora-de-tres-cabezales-5.webp",
+        "forradora-de-tres-cabezales-6.webp",
+        "forradora-de-tres-cabezales-7.webp"
+      ],
+      "orden": 7
+    }
+  ],
+  "noticias": [
+    {
+      "slug": "nuevo-sitio-web",
+      "titulo": "Estrenamos sitio web",
+      "cuerpo": "Renovamos nuestro sitio para que sea más fácil conocer nuestros productos, desarrollos a medida y novedades.\n\nDesde esta sección vamos a compartir noticias cortas sobre nuestro trabajo.",
+      "fecha": "2026-11-27"
+    }
+  ]
+}

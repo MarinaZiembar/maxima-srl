@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+# Nunca subir credenciales
+maxima-config.php
+database/actualizaciones/*.sql
+!database/actualizaciones/.gitkeep
+scripts/.catalogo.html
+scripts/.catalogo-img/

@@ -1,0 +1,95 @@
+[
+  {
+    "rubro": "Autopartistas",
+    "items": [
+      "Diseño y construcción de cilindros hidráulicos de pequeño recorrido para troquelar alfombras.",
+      "Diseño de posicionador de pieza para perforado por máquina de CNC.",
+      "Dosificadora gravimétrica de resina fenólica.",
+      "Colocadores automáticos de desmoldantes en matrices de moldeo.",
+      "Dosificadora de tela de tapicería.",
+      "Máquina neumática remachadora de cintas de freno.",
+      "Automatismos centralizados para grupos de prensas hidráulicas.",
+      "Proyecto y construcción de troqueles para corte de antirruidos varios de vehículos: Ford, Fiat, VW, Mercedes Benz, Renault.",
+      "Guillotina rotativa automática.",
+      "Troqueladoras neumáticas, semiautomáticas, para perforado de pasarruedas interiores de pick-up Toyota Hilux.",
+      "Construcción de matrices para moldeo de forros de embragues de diversos vehículos.",
+      "Máquina perforadora automática para bloques de frenos.",
+      "Equipos semiautomáticos para montajes de cajas de dirección.",
+      "Máquina automática rectificadora de cintas de freno.",
+      "Matrices de termoformado para partes de tapicería interior automotriz.",
+      "Equipos cambia-moldes de grandes dimensiones.",
+      "Dosificadora automática de tela de tapicería.",
+      "Matrices de moldeo para bloques de cintas de freno de camiones: Scania, Mercedes Benz, Volvo y Ford.",
+      "Engrafadora múltiple para antirruido delantero interior de automóviles Fiat.",
+      "Controladores de temperatura para prensa de moldeo de bloques de frenos.",
+      "Diseño y construcción de posicionador de aireador de habitáculos, para ser perforado por robot.",
+      "Construcción de dispositivos calibres para control de piezas terminales.",
+      "Construcción de troqueles para corte de alfombras varias de automóvil: Fiat, Ford, Mercedes Benz, Renault.",
+      "Construcción de rectificadora de interiores de bloques de freno.",
+      "Construcción de rectificadora de exteriores de bloques de freno.",
+      "Construcción de perforadora de bloques para cintas de freno de cargador automático."
+    ]
+  },
+  {
+    "rubro": "Alimenticias",
+    "items": [
+      "Diseño y construcción de máquina laminadora de masa.",
+      "Construcción de hornos de fermentación para panificados.",
+      "Construcción de horno rotativo, de calor envolvente, automático.",
+      "Diseño y construcción de máquina chipeadora de masa, automática.",
+      "Construcción e instalación de balanza para el pesaje de trigo en forma continua, instalada en molino harinero.",
+      "Modificación y actualización de motorización y comandos de máquinas amasadoras.",
+      "Diseño y construcción de dosificadores de aceite."
+    ]
+  },
+  {
+    "rubro": "Laboratorios y ensayos",
+    "items": [
+      "Reparación de equipos de laboratorio: centrífugas, agitadores, esterilizadores, disruptor celular (Cell Disruptor).",
+      "Construcción de gabinete para ensayos de ignifugacidad de materiales a ser usados en interior de automotores.",
+      "Diseño y construcción de banco de pruebas para bombas de agua presurizadas.",
+      "Construcción de equipos de laboratorio para ensayos de materiales autoextinguibles usados en interiores de automóviles.",
+      "Diseño y construcción de máquina extractora de tapas de bidones de agua potable.",
+      "Diseño y construcción de banco de pruebas para control de calidad en ensayos de hermeticidad de bombas de agua y electroválvulas.",
+      "Diseño y construcción de placa calefactora de temperatura controlada para mantenimiento de ceras de depilación.",
+      "Diseño y construcción de placa térmica para extendidos celulares en estudios genéticos prenatales.",
+      "Construcción de equipo de laboratorio (F.A.S.T.) para ensayos de fading en material de cintas de frenos."
+    ]
+  },
+  {
+    "rubro": "Industrias del plástico",
+    "items": [
+      "Tolvas colectoras de pellets recuperados.",
+      "Diseño de molino recuperador de material, de bajo ruido, como periférico de sopladoras.",
+      "Armado de serie de extrusoras de P.V.C.",
+      "Instalación de cortadora automática de cable-canal.",
+      "Instalación de tren de tiro calibrador de tubos de P.V.C.",
+      "Diseño y construcción de máquina automática para el corte de curvas de P.V.C.",
+      "Construcción de máquina automática para el corte de caños de P.V.C.",
+      "Diseño y construcción de máquina enrolladora de tubos corrugados.",
+      "Construcción de ciclón, conductos y colector de material pellets recuperado.",
+      "Construcción e instalación de equipos conformadores de caños de P.V.C."
+    ]
+  },
+  {
+    "rubro": "Otras industrias",
+    "items": [
+      "Instalación de celdas de carga en tolva dosificadora de polvos para grandes fundiciones ferrosas.",
+      "Construcción de filtro purificador de aire, con limpieza de mangas automático, de grandes dimensiones, para industria de fricción.",
+      "Alimentadores automáticos de materia prima para prensas de grandes dimensiones.",
+      "Construcción de sinfín helicoidal para descarga de máquina «doblez».",
+      "Construcción de varias prensas hidráulicas y neumáticas.",
+      "Desarrollo y construcción de filtro separador de agua en cañería de red de aire comprimido.",
+      "Freno mecánico y guiador de alambre de cobre esmaltado para bobinadoras.",
+      "Construcción de banco inercial para ensayos de frenos (pastillas de autos, trenes y aviones).",
+      "Construcción de equipo dosificador de carbonatos y ferrite, para línea de conformado de membrana asfáltica.",
+      "Diseño y construcción de dosificador para granos, por peso.",
+      "Producción en serie de acoplados rurales de 2,5 y 3,5 tn de capacidad de carga.",
+      "Reconstrucción y/o reparación de cilindros hidráulicos de máquinas agrícolas.",
+      "Diseño y construcción de estanterías para soportar bandejas para cría y engorde de ranas toro.",
+      "Proyecto de planta purificadora de aguas servidas para establecimientos productores de cerdos.",
+      "Diseño y construcción de cargador de bolsas, con balanza automática, para empaquetado de granos secos.",
+      "Construcción de pequeño molino triturador de cebada cervecera."
+    ]
+  }
+]

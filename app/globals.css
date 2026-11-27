@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+/* Paleta: naranja primario #F25A24 (acento), grafito #575250, carbón #1E1810, niebla #F6F7F8 + negro. */
+@theme {
+  --color-naranja: #f25a24;
+  --color-naranja-700: #d9461a;
+  --color-tinta: #0b0b0b;
+  --color-carbon: #1e1810;
+  --color-grafito: #575250;
+  --color-humo: #8f8a87;
+  --color-linea: #dcd9d7;
+  --color-niebla: #f6f7f8;
+
+  --font-sans: var(--font-almarai), "Almarai", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-almarai), "Almarai", ui-sans-serif, system-ui, sans-serif;
+
+  --ease-suave: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  --animate-zoom-lento: zoom-lento 14s var(--ease-suave) both;
+  --animate-pulso: pulso 2.4s ease-in-out infinite;
+  --animate-cinta: cinta var(--dur, 60s) linear infinite;
+  --animate-aparecer: aparecer 0.35s var(--ease-suave) both;
+  @keyframes cinta {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes aparecer {
+    from { opacity: 0; transform: scale(0.97); }
+  }
+  --animate-bajar: bajar 2.2s var(--ease-suave) infinite;
+  @keyframes zoom-lento {
+    from { transform: scale(1.1); }
+    to { transform: scale(1); }
+  }
+  @keyframes pulso {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.35; }
+  }
+  @keyframes bajar {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(260%); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-niebla font-sans text-grafito antialiased;
+  }
+  ::selection {
+    @apply bg-naranja text-white;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-naranja;
+  }
+}
+
+@layer components {
+  .titular {
+    @apply font-display font-semibold uppercase leading-[0.95] tracking-[-0.02em] text-tinta;
+    text-wrap: balance;
+  }
+  .etiqueta {
+    @apply flex items-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-humo;
+  }
+  /* Fotos a color con zoom suave al pasar el mouse */
+  .foto {
+    @apply object-cover transition-transform duration-[1200ms] ease-(--ease-suave);
+  }
+  .group:hover .foto {
+    @apply scale-[1.05];
+  }
+
+  /* ── Chaflanes: esquinas cortadas en diagonal, combinables ── */
+  .chaflan {
+    --tl: 0px;
+    --tr: 0px;
+    --br: 0px;
+    --bl: 0px;
+    clip-path: polygon(
+      var(--tl) 0, calc(100% - var(--tr)) 0, 100% var(--tr), 100% calc(100% - var(--br)),
+      calc(100% - var(--br)) 100%, var(--bl) 100%, 0 calc(100% - var(--bl)), 0 var(--tl)
+    );
+  }
+  .c-tl { --tl: var(--c, 48px); }
+  .c-tr { --tr: var(--c, 48px); }
+  .c-br { --br: var(--c, 48px); }
+  .c-bl { --bl: var(--c, 48px); }
+  .c-sm { --c: 28px; }
+  .c-lg { --c: clamp(40px, 7vw, 112px); }
+
+
+  /* Rejilla técnica de fondo */
+  .rejilla {
+    background-image:
+      linear-gradient(to right, rgb(11 11 11 / 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(11 11 11 / 0.05) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .rejilla-oscura {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  /* Header: sin línea arriba de todo; aparece al hacer scroll */
+  .cabecera {
+    @apply border-b border-transparent bg-niebla/0 transition-[background-color,border-color,backdrop-filter] duration-500;
+  }
+  [data-scrolled] .cabecera {
+    @apply border-linea/80 bg-niebla/85 backdrop-blur-md;
+  }
+  .enlace-nav {
+    @apply relative py-2 transition-colors duration-300 hover:text-tinta;
+  }
+  .enlace-nav::after {
+    content: "";
+    @apply absolute inset-x-0 bottom-0 h-px origin-right scale-x-0 bg-naranja transition-transform duration-[400ms] ease-(--ease-suave);
+  }
+  .enlace-nav:hover::after,
+  .enlace-nav:focus-visible::after {
+    @apply origin-left scale-x-100;
+  }
+
+  /* Flecha que avanza al pasar el mouse */
+  .flecha {
+    @apply transition-transform duration-300 ease-(--ease-suave);
+  }
+  a:hover > .flecha,
+  .group:hover .flecha {
+    @apply translate-x-0.5 -translate-y-0.5;
+  }
+}
+
+/* ── Acordeón nativo (<details>) con apertura animada ── */
+:root { interpolate-size: allow-keywords; }
+.acordeon::details-content {
+  block-size: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition:
+    block-size 0.55s var(--ease-suave),
+    opacity 0.45s var(--ease-suave),
+    content-visibility 0.55s allow-discrete;
+}
+.acordeon[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+
+/* ── Aparición al hacer scroll (solo si hay JavaScript) ── */
+[data-js] [data-revelar] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.9s var(--ease-suave),
+    transform 0.9s var(--ease-suave);
+  transition-delay: var(--d, 0ms);
+}
+[data-js] [data-revelar="izq"] { transform: translateX(-28px); }
+[data-js] [data-revelar="linea"] { transform: scaleX(0); transform-origin: left; opacity: 1; }
+[data-js] [data-revelar].visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-js] [data-revelar] { opacity: 1; transform: none; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

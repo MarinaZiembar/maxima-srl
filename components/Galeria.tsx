@@ -26,8 +26,8 @@ export function Visor({ nombre }: { nombre: string }) {
 }
 
 /**
- * Carrusel en movimiento continuo (fotos en blanco y negro).
- * Al pasar el mouse se detiene y la foto toma color; al hacer clic se abre el visor (lib/efectos.ts).
+ * Carrusel en movimiento continuo (fotos a color).
+ * Al pasar el mouse se detiene y la foto se agranda apenas; al hacer clic se abre el visor (lib/efectos.ts).
  */
 export function Galeria({ fotos, nombre, ruta }: Props) {
   if (fotos.length < 2) return null; // con una sola foto alcanza el hero
@@ -68,7 +68,7 @@ export function Galeria({ fotos, nombre, ruta }: Props) {
                   loading="lazy"
                   width={416}
                   height={288}
-                  className="size-full object-cover grayscale transition duration-700 ease-(--ease-suave) group-hover/foto:scale-105 group-hover/foto:grayscale-0"
+                  className="size-full object-cover transition duration-700 ease-(--ease-suave) group-hover/foto:scale-105"
                 />
               </button>
             </li>

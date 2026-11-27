@@ -41,11 +41,11 @@ export default function Inicio() {
       {/* 01 — Portada: ocupa toda la pantalla */}
       <section className="rejilla relative -mt-18 flex min-h-svh flex-col overflow-hidden pt-18">
         {/* línea naranja que pasa por detrás de la foto */}
-        <svg className="pointer-events-none absolute inset-0 size-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
+        <svg className="pointer-events-none absolute inset-0 hidden size-full lg:block" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
           <line x1="44" y1="104" x2="72" y2="-4" stroke="#f25a24" strokeWidth="1" vectorEffect="non-scaling-stroke" />
         </svg>
         {/* línea naranja que cruza solo la esquina inferior derecha de la foto */}
-        <svg className="pointer-events-none absolute inset-0 z-20 size-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
+        <svg className="pointer-events-none absolute inset-0 z-20 hidden size-full lg:block" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
           <line x1="80" y1="104" x2="104" y2="58" stroke="#f25a24" strokeWidth="1" vectorEffect="non-scaling-stroke" />
         </svg>
 

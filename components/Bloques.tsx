@@ -149,6 +149,20 @@ export function LlamadoContacto({ fondo = "niebla", separado = true }: { fondo?:
   );
 }
 
+function LogoCliente({ archivo, nombre }: { archivo: string; nombre: string }) {
+  return (
+    <img
+      src={`/img/clientes/${archivo}.webp`}
+      alt={nombre}
+      title={nombre}
+      loading="lazy"
+      width={205}
+      height={135}
+      className="max-h-full w-full object-contain opacity-70 grayscale transition duration-500 group-hover:scale-105 group-hover:opacity-100 group-hover:grayscale-0"
+    />
+  );
+}
+
 export function Clientes({ destacado = "confiaron en nosotros", corteInferior = true }: { destacado?: string; corteInferior?: boolean }) {
   return (
     <section className={`chaflan c-tl ${corteInferior ? "c-br" : ""} c-lg relative bg-white py-20 sm:py-24`}>
@@ -159,22 +173,35 @@ export function Clientes({ destacado = "confiaron en nosotros", corteInferior = 
             Conocé algunas empresas que <span className="text-naranja">{destacado}</span>
           </h2>
         </div>
-        <ul className="grid grid-cols-3 border-l border-t border-linea sm:grid-cols-4 lg:grid-cols-7">
+        {/* Desde tablet: grilla con todos los logos */}
+        <ul className="hidden grid-cols-4 border-l border-t border-linea sm:grid lg:grid-cols-7">
           {CLIENTES.map(([archivo, nombre], i) => (
             <li key={archivo} className="group relative grid aspect-[3/2] place-items-center border-b border-r border-linea p-4" data-revelar style={retraso(i % 7, 50)}>
               <span className="absolute left-0 top-0 h-px w-0 bg-naranja transition-all duration-500 group-hover:w-full" aria-hidden />
-              <img
-                src={`/img/clientes/${archivo}.webp`}
-                alt={nombre}
-                title={nombre}
-                loading="lazy"
-                width={205}
-                height={135}
-                className="max-h-full w-full object-contain opacity-70 grayscale transition duration-500 group-hover:scale-105 group-hover:opacity-100 group-hover:grayscale-0"
-              />
+              <LogoCliente archivo={archivo} nombre={nombre} />
             </li>
           ))}
         </ul>
+
+        {/* Mobile: carrusel de 3 × 3 que pasa solo */}
+        <div className="sm:hidden" data-carrusel data-intervalo="3500">
+          <div data-carrusel-pista className="flex snap-x snap-mandatory overflow-x-auto scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {Array.from({ length: Math.ceil(CLIENTES.length / 9) }, (_, p) => (
+              <ul key={p} className="grid w-full min-w-full shrink-0 snap-start grid-cols-3 border-l border-t border-linea">
+                {CLIENTES.slice(p * 9, p * 9 + 9).map(([archivo, nombre]) => (
+                  <li key={archivo} className="grid aspect-[3/2] place-items-center border-b border-r border-linea p-3">
+                    <LogoCliente archivo={archivo} nombre={nombre} />
+                  </li>
+                ))}
+              </ul>
+            ))}
+          </div>
+          <div className="mt-5 flex justify-center gap-2" aria-hidden>
+            {Array.from({ length: Math.ceil(CLIENTES.length / 9) }, (_, p) => (
+              <span key={p} data-carrusel-punto className="h-px w-8 bg-tinta/20 transition-colors duration-300 data-[activo]:bg-naranja" />
+            ))}
+          </div>
+        </div>
       </Contenedor>
     </section>
   );

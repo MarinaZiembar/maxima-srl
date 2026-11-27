@@ -51,7 +51,7 @@ export default function Desarrollos() {
               <details key={g.rubro} className="acordeon group" data-revelar style={retraso(i, 80)}>
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-7 [&::-webkit-details-marker]:hidden">
                   <span className="flex items-baseline gap-5">
-                    <span className="font-display text-sm font-extrabold text-naranja">/ {String(i + 1).padStart(2, "0")}</span>
+                    <span className="shrink-0 whitespace-nowrap font-display text-sm font-extrabold text-naranja">/ {String(i + 1).padStart(2, "0")}</span>
                     <span className="titular text-[clamp(1.6rem,3.4vw,2.8rem)] transition-colors duration-300 group-hover:text-naranja">{g.rubro}</span>
                   </span>
                   <span className="flex items-center gap-4 text-sm text-humo">

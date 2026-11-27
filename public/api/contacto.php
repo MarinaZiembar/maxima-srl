@@ -22,7 +22,9 @@ $in = json_decode($crudo ?: '', true);
 if (!is_array($in)) {
     responder_error('Solicitud inválida.');
 }
-$txt = static fn(string $k, int $max): string => mb_substr(trim((string) ($in[$k] ?? '')), 0, $max);
+$txt = function (string $k, int $max) use ($in): string {
+    return mb_substr(trim((string) ($in[$k] ?? '')), 0, $max);
+};
 
 // 2) Honeypot: a los bots les decimos que salió bien, pero no hacemos nada
 if ($txt('sitio_web', 200) !== '') {
@@ -88,7 +90,9 @@ $pdo->prepare('INSERT INTO mensajes (nombre, empresa, email, telefono, mensaje, 
     ->execute([':n' => $nombre, ':e' => $empresa ?: null, ':m' => $email, ':t' => $telefono ?: null, ':x' => $mensaje, ':ip' => $ip]);
 
 // Enviar mail (sin saltos de línea en cabeceras para evitar inyección)
-$limpio = static fn(string $s): string => str_replace(["\r", "\n", '%0a', '%0d'], ' ', $s);
+$limpio = function (string $s): string {
+    return str_replace(["\r", "\n", '%0a', '%0d'], ' ', $s);
+};
 $asunto = mb_encode_mimeheader('Consulta web: ' . $limpio($nombre), 'UTF-8');
 $cuerpo = "Nombre: $nombre\nEmpresa: " . ($empresa ?: '-') . "\nEmail: $email\nTeléfono: " . ($telefono ?: '-') . "\n\nMensaje:\n$mensaje\n\n--\nEnviado desde el formulario de maximasrl.com.ar";
 $cabeceras = implode("\r\n", [

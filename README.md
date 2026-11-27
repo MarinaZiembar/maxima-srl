@@ -48,7 +48,7 @@ npm run imagenes -- ~/Descargas/uploads
 3. **Credenciales** — copiar `database/maxima-config.example.php` como `/home/USUARIO/maxima-config.php` (**fuera** de `public_html`), completarlo y darle permisos `600`.
 4. **Correo** — crear la casilla `web@maximasrl.com.ar` (remitente del formulario).
 5. **Publicar** — `npm run build` y subir **el contenido** de `out/` a `public_html` (FTP o Administrador de archivos). Antes, hacer un backup del WordPress y moverlo a otra carpeta.
-6. **PHP** — cPanel → *Seleccionar versión de PHP* → 8.1 o superior, con `pdo_mysql`.
+6. **PHP** — cPanel → *Seleccionar versión de PHP* → 7.4 o superior (ideal 8.1+), con `pdo_mysql` y `mbstring`.
 
 ### Antispam del formulario
 

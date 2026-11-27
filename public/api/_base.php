@@ -2,6 +2,7 @@
 /**
  * Base común de la API (no se accede directamente: lo bloquea api/.htaccess).
  * Las credenciales viven FUERA de public_html, en ~/maxima-config.php.
+ * Compatible con PHP 7.2 o superior (recomendado 8.1+).
  */
 declare(strict_types=1);
 
@@ -66,7 +67,7 @@ function db(string $perfil = 'lectura'): PDO
     return $conexiones[$perfil] = $pdo;
 }
 
-function responder(mixed $data, int $codigo = 200, int $cacheSegundos = 0): never
+function responder($data, int $codigo = 200, int $cacheSegundos = 0): void
 {
     http_response_code($codigo);
     header($cacheSegundos > 0 ? "Cache-Control: public, max-age=$cacheSegundos" : 'Cache-Control: no-store');
@@ -74,7 +75,7 @@ function responder(mixed $data, int $codigo = 200, int $cacheSegundos = 0): neve
     exit;
 }
 
-function responder_error(string $mensaje, int $codigo = 400): never
+function responder_error(string $mensaje, int $codigo = 400): void
 {
     http_response_code($codigo);
     header('Cache-Control: no-store');

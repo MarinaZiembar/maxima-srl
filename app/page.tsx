@@ -172,7 +172,7 @@ export default function Inicio() {
         <div className="grid lg:grid-cols-2">
           <div className="group relative min-h-[360px] lg:min-h-[580px]" data-revelar="izq">
             <div className="absolute inset-0 overflow-hidden">
-              <img src="/img/desarrollos/chipeadora-de-masa.webp" alt="Chipeadora de masa automática desarrollada a medida" loading="lazy" width={640} height={480} className="foto size-full" />
+              <img src="/img/home/desarrollos-a-medida.webp" alt="Dispositivo de conformado de bobinas desarrollado a medida" loading="lazy" width={640} height={480} className="foto size-full" />
             </div>
             <Mira className="absolute left-6 top-6" />
           </div>

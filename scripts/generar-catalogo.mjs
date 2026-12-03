@@ -74,7 +74,8 @@ function especificaciones(p) {
     const filas = modelos[0].filas.map((r, i) => `<tr><td>${esc(r[0])}</td>${modelos.map((m) => `<td>${esc(m.filas[i]?.[1] ?? "")}</td>`).join("")}</tr>`).join("");
     return `<div class="modelo"><table class="comparar"><tr><th>Modelos</th>${modelos.map((m) => `<th>${esc(m.nombre)}</th>`).join("")}</tr>${filas}</table></div>`;
   });
-  if (vacios.length) html.push(`<p class="consultar">Modelos ${vacios.map((m) => esc(m.nombre)).join(" y ")}: consultanos por su ficha técnica.</p>`);
+  // Modelos sin ficha: cada uno con su propio bloque
+  for (const m of vacios) html.push(`<div class="modelo"><h4>Modelo ${esc(m.nombre)}</h4><p class="consultar">Consultanos por la ficha técnica completa de este modelo: info@maximasrl.com.ar · Tel: 4459-5533.</p></div>`);
   return `<div class="modelos">${html.join("")}</div>`;
 }
 

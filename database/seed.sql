@@ -1,4 +1,4 @@
--- Generado por scripts/contenido_a_sql.py el 27/11/2026 14:23
+-- Generado por scripts/contenido_a_sql.py el 02/12/2026 23:17
 -- Importar en phpMyAdmin (base de Máxima) → pestaña Importar.
 SET NAMES utf8mb4;
 START TRANSACTION;
@@ -45,54 +45,29 @@ La máquina también se puede utilizar con un solo cabezal activo.', 'A través 
 Posee un soporte de rollos de material a forrar, con freno, y un encarretador de material forrado. Este encarretador, en la medida que recoge el material, lo va devanando. El devanador no desplaza el material, sino que mueve el carretel para evitar deformaciones del material forrado. Para el devanado será necesario setear manualmente el ancho del carretel y, con el dato cargado por pantalla del ancho del material forrado, será suficiente para el correcto desplazamiento del devanador.
 
 La máquina tiene una pendiente de aceleración suave, y velocidad variable. Posee un sistema de pare automático en caso de corte o faltante de material de forrado en cualquiera de los cabezales. En caso de corte de alguno de los materiales de forrado; o apertura de la tapa de protección; o accionamiento de los botones de emergencia, la máquina se detendrá de inmediato.', 'forradora-de-alta-velocidad.webp', '["forradora-de-alta-velocidad.webp"]', 2, 1) ON DUPLICATE KEY UPDATE nombre=VALUES(nombre), descripcion=VALUES(descripcion), caracteristicas=VALUES(caracteristicas), como_funciona=VALUES(como_funciona), imagen=VALUES(imagen), galeria=VALUES(galeria), orden=VALUES(orden), publicado=VALUES(publicado);
-INSERT INTO productos (slug, nombre, descripcion, caracteristicas, como_funciona, imagen, galeria, orden, publicado) VALUES ('bobinadoras-con-devanador-automatico', 'Bobinadoras con devanador automático', 'Estas máquinas bobinadoras automáticas permiten la construcción de las bobinas de los transformadores de distribución eléctrica, de forma muy eficiente.', '[Ru-01]
-Diámetro máximo de la bobina: 300 mm
-Longitud máxima de la bobina: 300 mm
-Velocidad mínima de rotación: 80 rpm
-Velocidad máxima de rotación: 500 rpm
-Cantidad máxima de derivaciones: 12
+INSERT INTO productos (slug, nombre, descripcion, caracteristicas, como_funciona, imagen, galeria, orden, publicado) VALUES ('bobinadoras-con-devanador-automatico', 'Bobinadoras con devanador automático', 'Estas máquinas bobinadoras automáticas permiten la construcción de las bobinas de los transformadores de distribución eléctrica, de forma muy eficiente.', '[BM 28-40-15]
+Diámetro máximo de bobina: 280 mm
+Longitud máxima entre puntas: 400 mm
+Velocidad mínima de rotación: 40 rpm
+Velocidad máxima de rotación: 750 rpm
+Cantidad máxima de derivaciones: 14
 Cantidad máxima de espiras: 9999
-Paso mínimo de devanado: 0,25 mm
-Mecánica del devanador: servomotor
-Potencia motor de husillo: 3 H.P.
-Freno en: motor
-Interfaz de usuario con pantalla: Soft Touch de 6"
-Alimentación eléctrica: monofásica
-Longitud: 1.200 mm
-Altura: 1.000 mm
-Profundidad: 900 mm
-[Mi-01]
-Diámetro máximo de la bobina: 500 mm
-Longitud máxima de la bobina: 400 mm
-Velocidad mínima de rotación: 50 rpm
-Velocidad máxima de rotación: 450 rpm
-Cantidad máxima de derivaciones: 12
-Cantidad máxima de espiras: 9999
-Paso mínimo de devanado: 0,35 mm
-Mecánica del devanador: servomotor
-Potencia motor de husillo: 4 H.P.
-Freno en: motor
-Interfaz de usuario con pantalla: Soft Touch de 6"
-Alimentación eléctrica: trifásica
-Longitud: 1.700 mm
-Altura: 1.800 mm
-Profundidad: 900 mm
-[Fo-02]
-Diámetro máximo de la bobina: 600 mm
-Longitud máxima de la bobina: 1.100 mm
-Velocidad mínima de rotación: 20 rpm
-Velocidad máxima de rotación: 240 rpm
-Cantidad máxima de derivaciones: 12
-Cantidad máxima de espiras: 9999
-Paso mínimo de devanado: 0,50 mm
-Mecánica del devanador: servomotor
-Potencia motor de husillo: 5,5 H.P.
-Freno en: husillo
-Interfaz de usuario con pantalla: Soft Touch de 6"
-Alimentación eléctrica: trifásica
-Longitud: 2.300 mm
-Altura: 1.850 mm
-Profundidad: 900 mm
+Paso de devanado mín. / máx.: 0,10 – 2,5 mm
+Mecánica del devanador: motor paso a paso
+Potencia motor de husillo: 1,5 HP a 900 rpm
+Relación motor / husillo: 1 a 1
+Torque máximo disponible: 1,2 Kgm
+Capacidad de arrastre en diámetro máx.: 10 Kg
+Peso máximo de bobina: 30 Kg
+Freno electromagnético: motor
+Interfaz de usuario con pantalla: Display + teclado
+Alimentación eléctrica: 220 Vca + N (50 Hz)
+Conexión a tierra segura: requiere
+Consumo eléctrico: 1,5 Kw
+Fijación (cantidad-diámetro): 4 x 10 mm
+Longitud aproximada: 1.120 mm
+Altura aproximada: 650 mm
+Profundidad aproximada: 400 mm
 [Ru-02/3]
 Diámetro máximo sobre bancada: 400 mm
 Longitud máxima entre puntas: 700 mm
@@ -124,30 +99,7 @@ Avance máx. del devanador a 350 rpm: 7 mm por vuelta
 Avance máx. del devanador a 420 rpm (potenciómetro en máximo): 6 mm por vuelta
 (*) Contando las vueltas con un decimal. Sin decimal, el total de espiras es de 99.999.
 [Fo-02/3]
-[Di-04/15/2]
-[BM 28-40-15]
-Diámetro máximo de bobina: 280 mm
-Longitud máxima entre puntas: 400 mm
-Velocidad mínima de rotación: 40 rpm
-Velocidad máxima de rotación: 750 rpm
-Cantidad máxima de derivaciones: 14
-Cantidad máxima de espiras: 9999
-Paso de devanado mín. / máx.: 0,10 – 2,5 mm
-Mecánica del devanador: motor paso a paso
-Potencia motor de husillo: 1,5 HP a 900 rpm
-Relación motor / husillo: 1 a 1
-Torque máximo disponible: 1,2 Kgm
-Capacidad de arrastre en diámetro máx.: 10 Kg
-Peso máximo de bobina: 30 Kg
-Freno electromagnético: motor
-Interfaz de usuario con pantalla: Display + teclado
-Alimentación eléctrica: 220 Vca + N (50 Hz)
-Conexión a tierra segura: requiere
-Consumo eléctrico: 1,5 Kw
-Fijación (cantidad-diámetro): 4 x 10 mm
-Longitud aproximada: 1.120 mm
-Altura aproximada: 650 mm
-Profundidad aproximada: 400 mm', 'Carga de datos: por pantalla, donde se ingresan datos como ser la cantidad de espiras a cada derivación; curva de aceleración; velocidad máxima de giro; diámetro del material a bobinar; número de espiras por capa; etc.
+[Di-04/15/2]', 'Carga de datos: por pantalla, donde se ingresan datos como ser la cantidad de espiras a cada derivación; curva de aceleración; velocidad máxima de giro; diámetro del material a bobinar; número de espiras por capa; etc.
 
 Bobinado: posee un devanador de material que está “enclavijado” electrónicamente con el giro del husillo, y avanza según el ancho del material (dato que se carga por pantalla). Dicho devanador puede trabajar entre topes para la longitud de cada capa de bobinado o bien por número de espiras por capa. En este caso, dos vueltas antes de llegar al número de espira seteado la máquina anula el pedal y entra en una curva de frenado deteniendo el giro en la espira correspondiente. Lo mismo sucede cuando llega al número de espiras correspondiente a cada derivación, emitiendo en ambos casos una señal luminosa de aviso.
 
